@@ -1,0 +1,146 @@
+{
+  "testData": [
+    {
+      "key": "AcceptCookies",
+      "webType": "xpath",
+      "webValue": "//*[@id=\"onetrust-accept-btn-handler\"]"
+    },
+    {
+      "key": "GirisYapButton",
+      "webType": "xpath",
+      "webValue": "//*[@id=\"theme-app\"]/div/div/header/ul/li[2]/a"
+    },
+    {
+      "key": "emailInput",
+      "webType": "xpath",
+      "webValue": "//*[@id=\"zds-:r5:\"]"
+    },
+    {
+      "key": "passwordInput",
+      "webType": "xpath",
+      "webValue": "//*[@id=\"zds-:r8:\"]"
+    },
+    {
+      "key": "OturumAcButton",
+      "webType": "xpath",
+      "webValue": "//*[@id=\"app\"]/div/main/div[1]/div/div/form/button"
+    },
+    {
+      "key": "AraButton",
+      "webType": "xpath",
+      "webValue": "//a[@data-qa-id='header-search-text-link']\n"
+    },
+    {
+      "key": "AraButtonInput",
+      "webType": "xpath",
+      "webValue": "//input[@id='search-home-form-combo-input']\n"
+    },
+    {
+      "key": "AyakkabıSub",
+      "webType": "xpath",
+      "webValue": "//li[@id='search-home-form-combo-item-1']\n"
+    },
+    {
+      "key": "AyakkabıPicture",
+      "webType": "xpath",
+      "webValue": "//img[@data-qa-qualifier='media-image'\n     and contains(@alt,'altın rengi yüksek topuklu sandalet')]\n"
+    },
+    {
+      "key": "EkleButton",
+      "webType": "xpath",
+      "webValue": "//button[@data-qa-action='add-to-cart' \n        and contains(@aria-label,'RUGAN ARKASI AÇIK TOPUKLU SANDALET')]\n"
+    },
+    {
+      "key": "SizeButton",
+      "webType": "xpath",
+      "webValue": "//button[@data-qa-action='size-in-stock'][div[normalize-space()='38']]\n"
+    },
+    {
+      "key": "SepetiGor",
+      "webType": "xpath",
+      "webValue": "//a[@data-qa-action='nav-to-cart']\n"
+    },
+    {
+      "key": "DeleteButton",
+      "webType": "xpath",
+      "webValue": "//div[@data-qa-id='remove-order-item-unit' \n      and contains(@aria-label,'RUGAN ARKASI AÇIK TOPUKLU SANDALET')]\n"
+    },
+    {
+      "key" : "SepetBosMesaj",
+      "webType" : "xpath",
+      "webValue" : "//span[normalize-space()='SEPETİNİZ BOŞ']\n"
+    },
+    {
+      "key": "MenuButton",
+      "webType": "xpath",
+      "webValue": "//header//button[contains(@aria-label,'Menü') or contains(@aria-label,'menu') or contains(@class,'menu')]"
+    },
+    {
+      "key": "KadınButton",
+      "webType": "xpath",
+      "webValue": "//a[normalize-space()='KADIN'] | //a[contains(@href,'/tr/tr/kadin')]"
+    },
+    {
+      "key": "ErkekButton",
+      "webType": "xpath",
+      "webValue": "//a[normalize-space()='ERKEK'] | //a[contains(@href,'/tr/tr/erkek')]"
+    },
+    {
+      "key": "KadinInd",
+      "webType": "xpath",
+      "webValue": "(//a[@data-qa-action='unfold-category' and span[normalize-space()='İNDİRİM']])[1]\n"
+    },
+    {
+      "key": "ErkekInd",
+      "webType": "xpath",
+      "webValue": "(//a[@data-qa-action='unfold-category' and span[normalize-space()='İNDİRİM']])[2]\n"
+    },
+    {
+      "key": "KadinPic",
+      "webType": "xpath",
+      "webValue": "//img[@data-qa-qualifier='media-image' \n     and contains(@alt,'V yakalı siyah elbise')]\n"
+    },
+    {
+      "key": "ErkekPic",
+      "webType": "xpath",
+      "webValue": "//img[@data-qa-qualifier='media-image'\n     and contains(@alt,'gri soyut baskılı beyaz gömlek')]\n"
+    },
+    {
+      "key": "KadinEkle",
+      "webType": "xpath",
+      "webValue": "//button[@data-qa-action='add-to-cart' \n        and contains(@aria-label,'İNTERLOK MİDİ ELBİSE')]\n"
+    },
+    {
+      "key": "ErkekEkle",
+      "webType": "xpath",
+      "webValue": "//button[@data-qa-action='add-to-cart' \n        and contains(@aria-label,'ELASTİK SOYUT DESENLİ GÖMLEK')]\n"
+    },
+    {
+      "key": "KadinBeden",
+      "webType": "xpath",
+      "webValue": "//li/button[normalize-space()='S']\n"
+    },
+    {
+      "key": "ErkekBeden",
+      "webType": "xpath",
+      "webValue": "//button[@data-qa-action='size-in-stock'][div[normalize-space()='XL (US XL)']]\n"
+    },
+    {
+      "key": "KadinSip",
+      "webType": "xpath",
+      "webValue": "//a[@data-qa-action='nav-to-cart']\n"
+    },
+    {
+      "key": "ErkekSip",
+      "webType": "xpath",
+      "webValue": "//a[@data-qa-action='nav-to-cart']\n"
+    }
+  ]
+}
+
+
+
+
+
+
+

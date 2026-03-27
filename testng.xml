@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Cucumber Test Suite"
+       data-provider-thread-count="3"> <!-- IDE'de paralel senaryo/örnek sayısı -->
+
+    <listeners>
+        <!-- Extent için TestNG listener kullanıyorsan kalsın; yoksa bu bloğu sil -->
+        <listener class-name="utils.ExtentTestNGListener"/>
+    </listeners>
+
+    <test name="Cucumber Tests">
+        <classes>
+            <!-- Runner sınıfın: AbstractTestNGCucumberTests + @DataProvider(parallel = true) -->
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
